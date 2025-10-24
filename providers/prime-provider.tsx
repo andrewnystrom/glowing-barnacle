@@ -3,6 +3,7 @@ import { PrimeReactProvider } from '@primereact/core/config'
 import { PrimeReactStyleSheet } from '@primereact/core/stylesheet'
 import { useServerInsertedHTML } from 'next/navigation'
 import * as React from 'react'
+
 import Noir from '@/themes/noir'
 
 const styledStyleSheet = new PrimeReactStyleSheet()

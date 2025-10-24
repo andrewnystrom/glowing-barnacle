@@ -1,7 +1,8 @@
+import stylistic from '@stylistic/eslint-plugin'
 import { defineConfig, globalIgnores } from 'eslint/config'
 import nextVitals from 'eslint-config-next/core-web-vitals'
 import nextTs from 'eslint-config-next/typescript'
-import stylistic from '@stylistic/eslint-plugin'
+import eslintPluginImport from 'eslint-plugin-import'
 
 const eslintConfig = defineConfig([
   ...nextVitals,
@@ -16,9 +17,15 @@ const eslintConfig = defineConfig([
   ]),
   {
     plugins: {
-      '@stylistic': stylistic
+      '@stylistic': stylistic,
+      'import': eslintPluginImport
     },
     rules: {
+      'import/order': ['error', {
+        'groups': ['builtin', 'external', 'internal', 'parent', 'sibling', 'index'],
+        'newlines-between': 'always',
+        'alphabetize': { order: 'asc', caseInsensitive: true }
+      }],
       '@stylistic/quotes': ['error', 'single', { avoidEscape: true }],
       '@stylistic/semi': ['error', 'never'],
       '@stylistic/jsx-quotes': ['error', 'prefer-double']

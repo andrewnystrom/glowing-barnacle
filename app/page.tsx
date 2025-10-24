@@ -1,15 +1,17 @@
 'use client'
-import PrimeReactLogo from '../components/logo'
-import { Checkbox } from 'primereact/checkbox'
-import { Label } from 'primereact/label'
-import { RadioButton } from 'primereact/radiobutton'
-import { InputText } from 'primereact/inputtext'
-import { MeterGroup } from 'primereact/metergroup'
 import { Button } from 'primereact/button'
+import { Checkbox } from 'primereact/checkbox'
+import { InputText } from 'primereact/inputtext'
+import { Label } from 'primereact/label'
+import { MeterGroup } from 'primereact/metergroup'
+import { RadioButton } from 'primereact/radiobutton'
 import { Switch } from 'primereact/switch'
-import { ToggleButton } from 'primereact/togglebutton'
 import { Tag } from 'primereact/tag'
+import { ToggleButton } from 'primereact/togglebutton'
+
 import ThemeSwitcher from '@/components/theme-switcher'
+
+import PrimeReactLogo from '../components/logo'
 
 export default function Home() {
   return (
