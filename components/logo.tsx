@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react'
 
 export default function PrimeReactLogo() {
   return (
@@ -23,7 +23,7 @@ export default function PrimeReactLogo() {
         />
         <mask
           id="mask0_1397_2320"
-          style={{ maskType: "luminance" }}
+          style={{ maskType: 'luminance' }}
           maskUnits="userSpaceOnUse"
           x="0"
           y="0"
@@ -96,5 +96,5 @@ export default function PrimeReactLogo() {
         </clipPath>
       </defs>
     </svg>
-  );
+  )
 }

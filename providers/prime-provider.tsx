@@ -1,11 +1,11 @@
-"use client";
-import { PrimeReactProvider } from "@primereact/core/config";
-import { PrimeReactStyleSheet } from "@primereact/core/stylesheet";
-import { useServerInsertedHTML } from "next/navigation";
-import * as React from "react";
-import Noir from "@/themes/noir";
+'use client'
+import { PrimeReactProvider } from '@primereact/core/config'
+import { PrimeReactStyleSheet } from '@primereact/core/stylesheet'
+import { useServerInsertedHTML } from 'next/navigation'
+import * as React from 'react'
+import Noir from '@/themes/noir'
 
-const styledStyleSheet = new PrimeReactStyleSheet();
+const styledStyleSheet = new PrimeReactStyleSheet()
 
 export default function PrimeProvider({
   children,
@@ -13,12 +13,12 @@ export default function PrimeProvider({
   children?: React.ReactNode;
 }>) {
   useServerInsertedHTML(() => {
-    const styleElements = styledStyleSheet.getAllElements();
+    const styleElements = styledStyleSheet.getAllElements()
 
-    styledStyleSheet.clear();
+    styledStyleSheet.clear()
 
-    return <>{styleElements}</>;
-  });
+    return <>{styleElements}</>
+  })
 
   const primereact = {
     theme: {
@@ -28,14 +28,14 @@ export default function PrimeProvider({
           name: 'primereact',
           order: 'theme, base, primereact'
         },
-        darkModeSelector: ".dark"
+        darkModeSelector: '.dark'
       }
     },
-  };
+  }
 
   return (
     <PrimeReactProvider {...primereact} stylesheet={styledStyleSheet}>
       {children}
     </PrimeReactProvider>
-  );
+  )
 }

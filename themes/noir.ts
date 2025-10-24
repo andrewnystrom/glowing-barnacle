@@ -1,5 +1,5 @@
-import { definePreset } from '@primeuix/themes';
-import Aura from '@primeuix/themes/aura';
+import { definePreset } from '@primeuix/themes'
+import Aura from '@primeuix/themes/aura'
 
 const Noir = definePreset(Aura, {
   semantic: {
@@ -47,6 +47,6 @@ const Noir = definePreset(Aura, {
       }
     }
   }
-});
+})
 
-export default Noir;
+export default Noir

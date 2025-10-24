@@ -1,15 +1,15 @@
-"use client";
-import PrimeReactLogo from "../components/logo";
-import { Checkbox } from "primereact/checkbox";
-import { Label } from "primereact/label";
-import { RadioButton } from "primereact/radiobutton";
-import { InputText } from "primereact/inputtext";
-import { MeterGroup } from "primereact/metergroup";
-import { Button } from "primereact/button";
-import { Switch } from "primereact/switch";
-import { ToggleButton } from "primereact/togglebutton";
-import { Tag } from "primereact/tag";
-import ThemeSwitcher from "@/components/theme-switcher";
+'use client'
+import PrimeReactLogo from '../components/logo'
+import { Checkbox } from 'primereact/checkbox'
+import { Label } from 'primereact/label'
+import { RadioButton } from 'primereact/radiobutton'
+import { InputText } from 'primereact/inputtext'
+import { MeterGroup } from 'primereact/metergroup'
+import { Button } from 'primereact/button'
+import { Switch } from 'primereact/switch'
+import { ToggleButton } from 'primereact/togglebutton'
+import { Tag } from 'primereact/tag'
+import ThemeSwitcher from '@/components/theme-switcher'
 
 export default function Home() {
   return (
@@ -91,7 +91,7 @@ export default function Home() {
               <MeterGroup.Meter index={3} value={15} />
             </MeterGroup.Meters>
           </MeterGroup>
-          <ToggleButton.Group defaultValue={["bold"]} multiple>
+          <ToggleButton.Group defaultValue={['bold']} multiple>
             <ToggleButton value="bold" className="flex-1">
               <ToggleButton.Indicator>Bold</ToggleButton.Indicator>
             </ToggleButton>
@@ -145,5 +145,5 @@ export default function Home() {
         </div>
       </main>
     </div>
-  );
+  )
 }
