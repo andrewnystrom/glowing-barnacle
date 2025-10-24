@@ -22,7 +22,7 @@ export default function ThemeSwitcher() {
       iconOnly
       onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
     >
-      <i className={`pi ${theme === 'dark' ? 'pi-sun' : 'pi-moon'}`}></i>
+      <i data-testid="theme-switcher" className={`pi ${theme === 'dark' ? 'pi-sun' : 'pi-moon'}`}></i>
     </Button>
   )
 }
