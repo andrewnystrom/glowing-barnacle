@@ -28,7 +28,9 @@ const eslintConfig = defineConfig([
       }],
       '@stylistic/quotes': ['error', 'single', { avoidEscape: true }],
       '@stylistic/semi': ['error', 'never'],
-      '@stylistic/jsx-quotes': ['error', 'prefer-double']
+      '@stylistic/indent': ['error', 2],
+      '@stylistic/jsx-quotes': ['error', 'prefer-single'],
+      '@stylistic/arrow-parens': ['error', 'as-needed'],
     }
   }
 ])

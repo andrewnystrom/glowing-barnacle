@@ -7,7 +7,6 @@ export default function ThemeSwitcher() {
   const { theme, setTheme } = useTheme()
   const [mounted, setMounted] = useState(false)
 
-
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true)
@@ -18,11 +17,11 @@ export default function ThemeSwitcher() {
   }
   return (
     <Button
-      variant="outlined"
+      variant='outlined'
       iconOnly
       onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
     >
-      <i data-testid="theme-switcher" className={`pi ${theme === 'dark' ? 'pi-sun' : 'pi-moon'}`}></i>
+      <i data-testid='theme-switcher' className={`pi ${theme === 'dark' ? 'pi-sun' : 'pi-moon'}`}></i>
     </Button>
   )
 }

@@ -1,8 +1,11 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
 ## Getting Started
 
-First, run the development server:
+First, run the following command to install the dependencies:
+```bash
+npm install
+```
+
+Next, you can start up the development server with the following commands:
 
 ```bash
 npm run dev
@@ -20,6 +23,33 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Testing
+
+You can run unit test with the following command:
+```bash
+npm run test
+# or
+npm run test: ui
+# or
+npm run test:coverage
+```
+
+## Linting
+
+You can run the linter with the following command:
+```bash
+npm run lint
+```
+
+## Technology Stack
+1. NextJS - Version 16
+2. React - Version 19
+3. ESLint + Stylistic (with custom rules)
+4. Vitest
+5. Prime React (V11)
+6. Tailwind CSS (V4)
+7. React Testing Library (RTL)
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
@@ -29,8 +59,13 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Other Notes
+Make sure you have the following in your VS Code Settings JSON:
+```json
+{
+  "files.associations": {
+    "*.css": "tailwindcss",
+    "*.scss": "tailwindcss"
+  }
+}
+```
